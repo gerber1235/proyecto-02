@@ -1,6 +1,6 @@
 <div class="col-md-3">
     <div class="card">
-        <img src="" class="card-img-top" alt="...">
+        <img src="{{ $IMAGEN }}" class="card-img-top" alt="...">
         <div class="card-body">
             <h5 class="card-title">{{  $titulo  }}</h5>
             <p class="card-text">{{  $contenido  }}</p>
